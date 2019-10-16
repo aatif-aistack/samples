@@ -13,6 +13,8 @@ class ViewController: UIViewController {
     var count = 0
 
     override func viewDidLoad() {
+        super.viewDidLoad()
+
         if let flutterEngine = (UIApplication.shared.delegate as? AppDelegate)?.flutterEngine {
             methodChannel = FlutterMethodChannel(name: "dev.flutter.example/counter",
                                                  binaryMessenger: flutterEngine.binaryMessenger)
