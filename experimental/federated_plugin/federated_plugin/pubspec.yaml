@@ -14,6 +14,8 @@ dependencies:
     sdk: flutter
   federated_plugin_platform_interface:
     path: ../federated_plugin_platform_interface
+  federated_plugin_web:
+    path: ../federated_plugin_web
 
 dev_dependencies:
   flutter_test:
@@ -26,3 +28,5 @@ flutter:
       android:
         pluginClass: FederatedPlugin
         package: dev.flutter.federated_plugin
+      web:
+        default_package: federated_plugin_web
