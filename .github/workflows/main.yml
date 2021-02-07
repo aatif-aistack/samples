@@ -1,4 +1,4 @@
-name: Flutter CI
+name: Master Branch CI
 
 on:
   push:
